@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR" data-tema="vidro">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://fauzxjljuckyasiblilz.supabase.co https://drive.google.com https://*.googleusercontent.com; media-src https://fauzxjljuckyasiblilz.supabase.co https://drive.usercontent.google.com https://*.googleusercontent.com; font-src 'self'; connect-src 'self' https://fauzxjljuckyasiblilz.supabase.co https://www.googleapis.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0A1740">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="img/app-192.png">
+<link rel="icon" href="img/app-192.png">
+<title>Exibra Mídias</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="abertura" aria-hidden="true"><div class="ab-palco">
+  <div class="ab-halo"></div><div class="ab-anel"></div>
+  <div class="ab-flutua"><div class="ab-cresce"><div class="ab-gira"><img src="img/marca.png" alt="" draggable="false"><div class="ab-luzinha"><i></i></div></div></div></div>
+  <img class="ab-nome" src="img/abertura-nome.png" alt="" draggable="false">
+  <div class="ab-linha"><i></i></div><div class="ab-texto">Carregando...</div>
+</div></div>
+<div id="fundo" aria-hidden="true"><i></i><i></i><i></i></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="lente" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".008 .012" numOctaves="1" seed="4" result="n"/><feGaussianBlur in="n" stdDeviation="3" result="s"/><feDisplacementMap in="SourceGraphic" in2="s" scale="46" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<header id="topo">
+  <div class="logo"><img src="img/marca.png" alt=""><span><b>Exibra</b> Mídias<small id="quem"></small></span></div>
+  <button id="andamento" hidden><span class="t"></span><span class="barra"><i></i></span></button>
+  <div id="estado"><i></i><span></span></div>
+  <button id="luz" class="b i v" hidden></button>
+  <button id="sino" class="b i v" aria-label="Avisos" title="Avisos" hidden></button>
+</header>
+<div id="corpo">
+  <nav id="menu" aria-label="Menu"></nav>
+  <main id="pagina" tabindex="-1"></main>
+</div>
+<div id="soltar" hidden><div><svg viewBox="0 0 24 24"><path d="M12 16V4m0 0 5 5m-5-5L7 9M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg><b></b><span></span></div></div>
+<div id="recados" popover="manual" role="status" aria-live="polite"></div>
+<dialog id="caixa"></dialog>
+<script src="app.js"></script>
+</body>
+</html>
